@@ -124,6 +124,15 @@ namespace OOPSession01
             {
                 Console.WriteLine("Shipment not found");
             }
+
+            // h) Demonstrate DeliveryAddress struct copy behavior
+            DeliveryAddress deliveryAddress1 = new DeliveryAddress("New York", "5th Avenue", 123);
+            DeliveryAddress deliveryAddress2 = deliveryAddress1;
+            deliveryAddress2.City = "Los Angeles";
+            deliveryAddress2.Street = "Sunset Boulevard";
+            deliveryAddress2.BuildingNumber = 456;
+            Console.WriteLine($"Delivery Address 1: {deliveryAddress1.GetFullAddress()}");
+            Console.WriteLine($"Delivery Address 2: {deliveryAddress2.GetFullAddress()}");
         }
     }
 }
