@@ -47,24 +47,26 @@ namespace OOPSession01
             #endregion
 
             #region Q2
-            //2.Ceate a Shipment struct
-            DeliveryAddress deliveryAddress = new DeliveryAddress("New York", "5th Avenue", 123);
-            Shipment shipment = new Shipment("TRK-1001", "Laptop", 3.5, 60M, deliveryAddress);
-            Shipment ship = new Shipment("1002");
+            ////2.Ceate a Shipment struct
+            //DeliveryAddress deliveryAddress = new DeliveryAddress("New York", "5th Avenue", 123);
+            //Shipment shipment = new Shipment("TRK-1001", "Laptop", 3.5, 60M, deliveryAddress);
+            //Shipment ship = new Shipment("1002");
 
-            shipment.PrintShipment();
-            ship.PrintShipment();
+            //shipment.PrintShipment();
+            //ship.PrintShipment();
 
-            shipment.UpdateDeliveryFee(70M);
-            Console.WriteLine("\nAfter valid fee update :");
-            shipment.PrintShipment();
+            //shipment.UpdateDeliveryFee(70M);
+            //Console.WriteLine("\nAfter valid fee update :");
+            //shipment.PrintShipment();
 
-            shipment.UpdateDeliveryFee(-10M);
-            Console.WriteLine("\nAfter invalid fee update :");
-            shipment.PrintShipment(); // ignore invalid update, fee remains unchanged
+            //shipment.UpdateDeliveryFee(-10M);
+            //Console.WriteLine("\nAfter invalid fee update :");
+            //shipment.PrintShipment(); // ignore invalid update, fee remains unchanged
 
 
             #endregion
+
+
         }
     }
 }
