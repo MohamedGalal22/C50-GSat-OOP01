@@ -36,14 +36,19 @@ namespace OOPSession01
 
             #region Q1
             //1. Create a DeliveryAddress struct with:
-            DeliveryAddress deliveryAddress1 = new DeliveryAddress("New York", "5th Avenue", 123);
-            DeliveryAddress deliveryAddress2 = deliveryAddress1;
-            deliveryAddress2.City = "Los Angeles";
-            deliveryAddress2.Street = "Sunset Boulevard";
-            deliveryAddress2.BuildingNumber = 456;
-            Console.WriteLine($"Delivery Address 1: {deliveryAddress1.GetFullAddress()}");
-            Console.WriteLine($"Delivery Address 2: {deliveryAddress2.GetFullAddress()}");
-            #endregion        
+            //DeliveryAddress deliveryAddress1 = new DeliveryAddress("New York", "5th Avenue", 123);
+            //DeliveryAddress deliveryAddress2 = deliveryAddress1;
+            //deliveryAddress2.City = "Los Angeles";
+            //deliveryAddress2.Street = "Sunset Boulevard";
+            //deliveryAddress2.BuildingNumber = 456;
+            //Console.WriteLine($"Delivery Address 1: {deliveryAddress1.GetFullAddress()}");
+            //Console.WriteLine($"Delivery Address 2: {deliveryAddress2.GetFullAddress()}");
+            #endregion
+
+            #region Q2
+            //2.Ceate a Shipment struct
+
+            #endregion
         }
     }
 }
