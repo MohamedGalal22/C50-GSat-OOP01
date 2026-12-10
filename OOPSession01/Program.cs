@@ -102,6 +102,13 @@ namespace OOPSession01
                 bool added = center.AddShipment(shipment);
                 Console.WriteLine(added ? "Shipment added successfully." : "Failed to add shipment.");
             }
+
+            // d) Print the three shipments using the integer indexer
+            Console.WriteLine("\n=== Stored Shipments (by Index) ===");
+            for (int i = 0; i < 3; i++)
+            {
+                center[i].PrintShipment();
+            }
         }
     }
 }
