@@ -55,4 +55,47 @@ internal struct Shipment
 
     public decimal EstimatedCost => DeliveryFee + ((decimal)Weight * 5M);
 
+    public Shipment(string trackingCode)
+    {
+        TrackingCode = trackingCode;
+        Description = "Unknown";
+        Weight = 1;
+        DeliveryFee = 50M;
+        Destination = new DeliveryAddress("New York", "5th Avenue", 123);
+    }
+
+    public Shipment(
+        string trackingCode,
+        string description,
+        double weight,
+        decimal deliveryFee,
+        DeliveryAddress destination)
+    {
+        TrackingCode = trackingCode;
+        Description = description;
+        Weight = weight;
+        DeliveryFee = deliveryFee;
+        Destination = destination;
+    }
+
+    public void UpdateDeliveryFee(decimal newFee)
+    {
+        if(newFee > 0)
+        {
+            DeliveryFee = newFee;
+        }
+    }
+
+    public void PrintShipment()
+    {
+        Console.WriteLine("----- Shipment Details -----");
+        Console.WriteLine($"Tracking Code : {TrackingCode}");
+        Console.WriteLine($"Description   : {Description}");
+        Console.WriteLine($"Weight        : {Weight} kg");
+        Console.WriteLine($"Delivery Fee  : {DeliveryFee:F2}");
+        Console.WriteLine($"Destination   : {Destination.GetFullAddress()}");
+        Console.WriteLine($"Estimated Cost: {EstimatedCost:F2}");
+        Console.WriteLine("----------------------------");
+    }
+
 }
