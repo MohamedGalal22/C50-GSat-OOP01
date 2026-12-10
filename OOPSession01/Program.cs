@@ -109,6 +109,21 @@ namespace OOPSession01
             {
                 center[i].PrintShipment();
             }
+
+            // e), f), & g) Ask for a tracking code, search by string indexer, and print result
+            Console.Write("\nEnter a tracking code to search: ");
+            string searchCode = Console.ReadLine() ?? string.Empty;
+
+            Shipment foundShipment = center[searchCode];
+            if (!string.IsNullOrWhiteSpace(foundShipment.TrackingCode))
+            {
+                Console.WriteLine("\nShipment found:");
+                foundShipment.PrintShipment();
+            }
+            else
+            {
+                Console.WriteLine("Shipment not found");
+            }
         }
     }
 }
