@@ -1,4 +1,8 @@
-﻿namespace OOPSession01
+﻿using System.ComponentModel.DataAnnotations;
+using System.Data;
+using System.Runtime.ConstrainedExecution;
+
+namespace OOPSession01
 {
     internal class Program
     {
@@ -14,6 +18,17 @@
             //b) What happens when a Customer variable is copied into another variable and one variable modifies the object
             //  Class is a Reference Type. When it is copied, both variables reference the same object in memory.
             //  Therefore, modifying the object through one variable affects the other variable. 
+            #endregion
+
+            #region Question 2
+            // a) Identify at least three problems with this design from an encapsulation perspective.
+            //1) All fields are public, so anyone can access and modify them directly.
+            //2) There is no data validation, allowing invalid values such as negative Weight.
+            //3) The internal data is not protected, so the object can be modified without control.
+
+            // b) How can private fields and public properties improve this design?
+            //  Private fields protect the internal data from direct access, while public properties provide controlled access to the data.
+            //  Properties can also implement validation and business rules to ensure valid values.
             #endregion
         }
     }
