@@ -66,7 +66,42 @@ namespace OOPSession01
 
             #endregion
 
+            //6. In Main, build a Console Application that does the following:
+            // a) Create a DeliveryCenter
+            DeliveryCenter center = new DeliveryCenter();
 
+            // b) & c) Read data for three shipments, create each Shipment, and add to DeliveryCenter
+            for (int i = 0; i < 3; i++)
+            {
+                Console.WriteLine($"\n=== Enter details for Shipment #{i + 1} ===");
+
+                Console.Write("Tracking Code: ");
+                string trackingCode = Console.ReadLine() ?? string.Empty;
+
+                Console.Write("Description: ");
+                string description = Console.ReadLine() ?? string.Empty;
+
+                Console.Write("Weight (kg): ");
+                double weight = double.TryParse(Console.ReadLine(), out double parsedWeight) ? parsedWeight : 1.0;
+
+                Console.Write("Delivery Fee: ");
+                decimal deliveryFee = decimal.TryParse(Console.ReadLine(), out decimal parsedFee) ? parsedFee : 50m;
+
+                Console.Write("City: ");
+                string city = Console.ReadLine() ?? string.Empty;
+
+                Console.Write("Street: ");
+                string street = Console.ReadLine() ?? string.Empty;
+
+                Console.Write("Building Number: ");
+                int buildingNumber = int.TryParse(Console.ReadLine(), out int parsedBuilding) ? parsedBuilding : 1;
+
+                DeliveryAddress destination = new DeliveryAddress(city, street, buildingNumber);
+                Shipment shipment = new Shipment(trackingCode, description, weight, deliveryFee, destination);
+
+                bool added = center.AddShipment(shipment);
+                Console.WriteLine(added ? "Shipment added successfully." : "Failed to add shipment.");
+            }
         }
     }
 }
