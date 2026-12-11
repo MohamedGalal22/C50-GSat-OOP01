@@ -53,7 +53,7 @@ internal class DeliveryCenter
 
         for(int i = 0; i < shipments.Length; i++)
         {
-            if (string.IsNullOrWhiteSpace(shipments[i].TrackingCode))
+            if (!string.IsNullOrWhiteSpace(shipments[i].TrackingCode))
             {
                 shipments[i] = shipment;
                 return true;
