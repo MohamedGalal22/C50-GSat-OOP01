@@ -1,7 +1,7 @@
 ﻿
 namespace OOPSession01;
 
-internal class DeliveryCenter
+internal struct DeliveryCenter
 {
     private Shipment[] shipments;
 
